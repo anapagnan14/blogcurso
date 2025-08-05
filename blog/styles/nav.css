@@ -1,0 +1,88 @@
+nav {
+  width: 100%;
+  height: 45vh;
+  margin: 0;
+  padding: 0 2vw 3vw 2vw;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+
+  background-image: url(bolo-de-fuba-17-0711.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  position: relative;
+  color: #fff;
+}
+
+nav::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+  border-radius: 8px;
+}
+
+#infos {
+  display: flex;
+  flex-direction: column;
+  gap: 2vh;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+#infos h1 {
+  font-size: 3.5vw;
+}
+
+#infos p {
+  font-size: 1.2vw;
+}
+
+#infos button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#botao_nav {
+  display: flex;
+  gap: 0.5rem;
+}
+
+#botao_nav div {
+  width: 10px;
+  height: 10px;
+  background-color: #fff;
+  border-radius: 50%;
+}
+
+#autor {
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  align-self: flex-end;
+  margin-right: 2vw;
+  margin-bottom: 2vh;
+  position: relative;
+  z-index: 1;
+}
+
+#autor_img {
+  width: 60px;
+  height: 60px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #000;
+}
